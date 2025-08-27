@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Noumis Cakés",
   description: "Handcrafted cakes, puddings & desserts baked with love for every occasion. Taste the sweetness of happiness!",
+  verification: {
+    google: "Z8aKSLvCzeew_AQQaAYcVVaWIJuQ_nC8El2RiLTW8Vk", // paste ONLY the value from content=""
+  }
 };
 
 export default function RootLayout({
